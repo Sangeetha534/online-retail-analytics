@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+venv/
+
+# Data files
+data/raw/*
+!data/processed/online_retail_clean.csv
+
+# Streamlit cache
+.streamlit/
+
+# VS Code / IDE
+.vscode/
+.idea/
